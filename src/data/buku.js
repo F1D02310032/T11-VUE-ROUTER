@@ -1,0 +1,58 @@
+export const bukuAwal = [
+  {
+    id: 1,
+    judul: 'Laskar Pelangi',
+    penulis: 'Andrea Hirata',
+    tahun: 2005,
+    genre: 'Novel',
+  },
+  {
+    id: 2,
+    judul: 'Bumi Manusia',
+    penulis: 'Pramoedya Ananta Toer',
+    tahun: 1980,
+    genre: 'Fiksi sejarah',
+  },
+  {
+    id: 3,
+    judul: 'Perahu Kertas',
+    penulis: 'Dee Lestari',
+    tahun: 2009,
+    genre: 'Novel romantis',
+  },
+  {
+    id: 4,
+    judul: 'Negeri 5 Menara',
+    penulis: 'Ahmad Fuadi',
+    tahun: 2009,
+    genre: 'Novel',
+  },
+  {
+    id: 5,
+    judul: 'Filosofi Teras',
+    penulis: 'Henry Manampiring',
+    tahun: 2018,
+    genre: 'Pengembangan diri',
+  },
+  {
+    id: 6,
+    judul: 'Cantik Itu Luka',
+    penulis: 'Eka Kurniawan',
+    tahun: 2002,
+    genre: 'Fiksi sejarah',
+  },
+  {
+    id: 7,
+    judul: 'Pulang',
+    penulis: 'Tere Liye',
+    tahun: 2015,
+    genre: 'Novel petualangan',
+  },
+  {
+    id: 8,
+    judul: 'Sebuah Seni untuk Bersikap Bodo Amat',
+    penulis: 'Mark Manson',
+    tahun: 2016,
+    genre: 'Pengembangan diri',
+  },
+]
